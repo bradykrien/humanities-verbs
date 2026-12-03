@@ -1,0 +1,35 @@
+# gitignore
+
+# Data Files
+data/
+*.csv
+*.json
+*.jsonl
+*.jsonl.gz
+*.parquet
+*.pkl
+*.xlsx
+
+# Jupyter Notebook Files
+.ipynb_checkpoints/
+
+# Python Outputs
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Configuration Files
+config.toml
+
+# Scratchpads
+scratchnotebook*.ipynb
+scratchpad*.py
+
+# Virtual Environment
+.venv/
+
+# OS & Editor Files
+.vscode/
+.DS_Store
