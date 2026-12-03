@@ -3,9 +3,9 @@
 # Data Files
 data/
 *.csv
+*.gz
 *.json
 *.jsonl
-*.jsonl.gz
 *.parquet
 *.pkl
 *.xlsx
