@@ -4,7 +4,7 @@
 >
 > **Revised 2026-12-01:** the checksum algorithm changed from SHA-256 to MD5, and the date the checksums were recorded (November 23, 2026) was added.
 >
-> **AI assistance:** Claude (Anthropic), through Claude Code, helped draft and revise this plan. See the project's AI use statement (`AI_USE.md`).
+> **AI assistance:** Claude Opus 5.5 (Anthropic), through Claude Code, helped draft and revise this plan. See the project's AI use statement (`AI_USE.md`).
 
 ## Plan details
 
