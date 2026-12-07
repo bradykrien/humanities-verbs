@@ -1,4 +1,4 @@
-# Humanist Verbs: Data Management Plan
+# Humanities Verbs: Data Management Plan
 
 > This Markdown file is the master version of the plan. It was first exported from DMPTool on 2026-11-23 (DMPTool last modified 11-19-2026). This plan is reviewed at major project milestones and at least once a year (see [Review](#period-of-data-retention)).
 >
@@ -197,6 +197,6 @@ University OneDrive accounts are removed after an employee leaves UW–Madison. 
 | Title | Type | Anticipated release date | Initial access level | Intended repository | Anticipated file size | License | Metadata standard | May contain sensitive data? | May contain PII? |
 |---|---|---|---|---|---|---|---|---|---|
 | Working Title: What Do Humanists DO? | Text | 2027-11-30 | Open | MINDS@UW | | CC BY 4.0 International | None specified | No | No |
-| Humanist Verbs derived dataset | Dataset | 2029-04-30 | Open | Dryad | | CC0 1.0 Universal | DataCite Metadata Schema | No | No |
-| Humanist Verbs code | Software | Unspecified | Open | Zenodo | | MIT License | DataCite Metadata Schema | No | No |
+| Humanities Verbs derived dataset | Dataset | 2029-04-30 | Open | Dryad | | CC0 1.0 Universal | DataCite Metadata Schema | No | No |
+| Humanities Verbs code | Software | Unspecified | Open | Zenodo | | MIT License | DataCite Metadata Schema | No | No |
 | Presentations and teaching materials | Text | Unspecified | Open | MINDS@UW | | CC BY 4.0 International | None specified | No | No |
