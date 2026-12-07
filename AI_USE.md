@@ -60,7 +60,7 @@ The statement above leaves out any heading where AI was not used. For transparen
   - high-throughput computing
   - bibliometric data
 
-  In each area the researcher does the work himself. The AI explains concepts with invented examples, reviews his work when asked, and pushes him to explain his choices. His learning log (`docs/learning_log.md`) records the process.
+  In each area the researcher does the work himself. The AI explains concepts with invented examples, reviews his work when asked, and pushes him to explain his choices. His learning log privately records the process for his own  in preparation of additional reflection later.
 - **The JSTOR data stays out of AI tools.** The JSTOR full text and metadata are licensed under ITHAKA/JSTOR's Text Analysis Support Terms, and the data management plan treats them as confidential. JSTOR's terms permit using AI for text analysis; this project's plan is stricter. The AI does not see the data, and does not run code against it. Any step that requires reading real text is done by the researcher. The data is never used to train or improve any AI model.
 - **The rules are written down.** The assistant's ground rules are in [`CLAUDE.md`](CLAUDE.md), which Claude Code loads automatically in every session in this repository.
 - **Commits are the researcher's.** He makes every commit himself. A commit that includes material drafted by the AI, such as this file, carries a `Co-Authored-By: Claude` line. Commits of his own work don't, even when the AI taught or reviewed along the way.
