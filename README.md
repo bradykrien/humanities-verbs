@@ -16,7 +16,7 @@ The data for this project was access from JSTOR and the initial dataset is not s
 ## AI Use
 One of the goals of this project is to think through the ways that AI can be used productively in humanities research projects and to experiment with different approaches while maintaining scholarly rigor, transparency, and focusing on learning and development. 
 
-To this end, I am experimenting with developing and using an "AI management plan" that, following the Weaver (2024) AI Disclosure Framework, lays out the permissible uses of AI within the scope of this project. This AI management plan was developed with the assistance of Claude Opus 5.5 (Anthropic) and the specific details of the permissible uses are laid out in the AI.md file included in this repo. 
+To this end, I am experimenting with developing and using an "AI management plan" that, following the Weaver (2024) AI Disclosure Framework, lays out the permissible uses of AI within the scope of this project. This AI management plan was developed with the assistance of Claude Opus 5.5 (Anthropic) and the specific details of the permissible uses are laid out in the AI_USE.md file included in this repo. 
 
 ## License
 The code covered in this repo is covered under an MIT License. This excluded the original data from JSTOR. 
