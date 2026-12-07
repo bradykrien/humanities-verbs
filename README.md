@@ -6,7 +6,7 @@
 **Status:** **In-Progress.** This research is still in its early stages, specifically at the point of project setup and data cleanup.
 
 ## Data
-The data for this project was access from JSTOR and the initial dataset is not shareable. Lists of items included in the analysis and intermediary products are forthcoming, in accordance with the terms of use of JSTOR text and data mining data products. 
+The data for this project was access from JSTOR and the initial dataset is not shareable. Lists of items included in the analysis and derived products are forthcoming, in accordance with the terms of use of JSTOR text and data mining data products. 
 
 ## Environment
 - Python 3.14.10
