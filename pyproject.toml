@@ -7,7 +7,7 @@ name = 'verbosity'
 version = '0.1.0'
 description = 'An NLP package for analyzing verb usage in academic writing' 
 readme = 'README.md'
-requires-python = '>=3.10.14'
+requires-python = '>=3.14.10'
 license = 'MIT'
 authors = [
     {name = 'Brady Krien', email = '26286556+bradykrien@users.noreply.github.com'}
