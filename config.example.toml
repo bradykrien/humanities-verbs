@@ -9,14 +9,14 @@
 # never be shared or committed
 
 [data]
-# This is the pathway to the datafiles stored in the Data/ 
+# This is the pathway to the datafiles stored in the Data/
 # directory in OneDrive (the one with manifest-md5.txt)
 # ~ paths are allowed and will be expanded by the loader
 data_root = ""
 
 [open_alex]
-# This OpenAlex API key facilitates running bibliometric 
+# This OpenAlex API key facilitates running bibliometric
 # analysis against the OpenAlex citation database
-# OA access can be facilitated by either email or an api key
+# OpenAlex access can be facilitated by either email or an api key
 api_key = ""
 email = ""
