@@ -1,0 +1,17 @@
+# This is the configuration file for the verbosity
+# Natural Language Processing Package
+
+# This packages should be copied as `config.toml` and stored in
+# ~/Library/Application Support/verbosity/
+
+[data]
+# This is the pathway to the datafiles stored in the Data/ 
+# directory in OneDrive (the one with manifest-md5.txt)
+# Relavtive paths are allowed and will be expanded by the loader
+data_root = ""
+
+[OpenAlex]
+# This OpenAlex API key facilitates running bibliometric 
+# analysis against the OpenAlex citation database
+open_alex_api_key = ""
+open_alex_email = ""
