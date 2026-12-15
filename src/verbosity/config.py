@@ -16,6 +16,15 @@ Specs:
 
 
 # Locate config file
+import sys
+
+def locate_config():
+    if sys.platform == 'darwin':
+        config_file = '~/Library/Application Support/verbosity/config.toml'
+    elif sys.platform == 'linux':
+        config_file = '~/.config/verbosity/config.toml'
+    else:
+        raise OSError(f'Operating system {sys.platform} is unrecognized')
 
 # Read config file
 
@@ -23,6 +32,6 @@ Specs:
 from pathlib import Path
 import os
 print(Path.cwd())
-os.path.isfile(os.path.join(os.path.expanduser('~'), 'OneDrive - UW-Madison'))
+os.path.isfile(os.path.join(os.path.expanduser('~'), ''))
 
 
