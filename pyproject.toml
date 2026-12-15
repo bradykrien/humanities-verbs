@@ -1,11 +1,11 @@
 [build-system]
 requires = ['setuptools >= 77']
-build-backend = 'setuptools.build'
+build-backend = 'setuptools.build_meta'
 
-[project] 
-name = 'verbosity' 
+[project]
+name = 'verbosity'
 version = '0.1.0'
-description = 'An NLP package for analyzing verb usage in academic writing' 
+description = 'An NLP package for analyzing verb usage in academic writing'
 readme = 'README.md'
 requires-python = '>=3.14.10'
 license = 'MIT'
