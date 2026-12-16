@@ -13,20 +13,28 @@ Specs:
 [] check that `data_root` is a folder and contains `manifest-md5.txt'
 [] raise clear errors that never print the whole config
 """
+# Packages
+import sys
+import tomllib
 
 
 # Locate config file
-import sys
-
-def locate_config():
+def locate_config_toml():
     if sys.platform == 'darwin':
-        config_file = '~/Library/Application Support/verbosity/config.toml'
+        config_toml = '~/Library/Application Support/verbosity/config.toml'
     elif sys.platform == 'linux':
-        config_file = '~/.config/verbosity/config.toml'
+        config_toml = '~/.config/verbosity/config.toml'
     else:
         raise OSError(f'Operating system {sys.platform} is unrecognized')
+    return config_toml
+
+# Check if the config file exists
 
 # Read config file
+def read_config(config_toml):
+    with open(config_toml, 'rb') as config_file:
+        config = tomllib.load(config_file)
+        
 
 # expand ~ 
 from pathlib import Path
