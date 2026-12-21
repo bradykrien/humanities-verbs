@@ -13,3 +13,5 @@ authors = [
     {name = 'Brady Krien', email = '26286556+bradykrien@users.noreply.github.com'}
 ]
 
+[project.optional-dependencies]
+dev = ['pytest']
