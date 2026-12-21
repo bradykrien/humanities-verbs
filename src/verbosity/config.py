@@ -13,6 +13,10 @@ import sys
 import tomllib
 from pathlib import Path
 
+# Custom Error Defition
+class ConfigError(Exception): 
+    """The config file was found but its content are not usable."""
+
 
 # Locate config file
 def default_config_path():
