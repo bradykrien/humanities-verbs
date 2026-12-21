@@ -1,9 +1,4 @@
 """
-This is the scratchpad python file and it's excluded from 
-the repository
-"""
-
-"""
 CONFIG LOADER
 Specs: 
 [] find the config: --config if given, otherwise the OS default folder
