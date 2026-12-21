@@ -26,7 +26,7 @@ config.toml
 # Scratchpads
 scratchnotebook*.ipynb
 scratchpad*.py
-
+scratchpad*.txt
 # Virtual Environment
 .venv/
 
