@@ -15,7 +15,7 @@ from pathlib import Path
 
 # Custom Error Defition
 class ConfigError(Exception): 
-    """The config file was found but its content are not usable."""
+    """The config file was found but its contents are not usable."""
 
 
 # Locate config file
